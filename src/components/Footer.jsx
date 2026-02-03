@@ -4,17 +4,17 @@ import { memo } from "react";
 // Social links data outside the component for efficiency
 const socialLinks = [
   {
-    href: "https://github.com/akashweb05",
+    href: "https://github.com/prabhweb03",
     title: "GitHub",
     icon: Github,
   },
   {
-    href: "https://www.linkedin.com/in/akashweb05/",
+    href: "https://www.linkedin.com/in/prabhjot-singh-a4b21236b/",
     title: "LinkedIn",
     icon: Linkedin,
   },
   {
-    href: "mailto:akashweb05@gmail.com",
+    href: "mailto:prabhweb03@gmail.com",
     title: "Email",
     icon: Mail,
   },
@@ -25,7 +25,8 @@ const Footer = memo(() => {
     <footer className="w-full bg-muted/30 border-t border-border pt-8 pb-10 mt-32">
       <div className="max-w-5xl mx-auto px-4 sm:px-8 flex flex-col items-center text-center gap-5">
         <div className="text-sm text-muted-foreground">
-          © 2025 Akashdeep Singh. All rights reserved.
+          © 2025 – {new Date().getFullYear()} Prabhjot Singh. All rights
+          reserved.
         </div>
         <div className="flex justify-center gap-6">
           {socialLinks.map(({ href, title, icon: Icon }) => (

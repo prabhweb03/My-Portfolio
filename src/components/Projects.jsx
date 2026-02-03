@@ -90,45 +90,7 @@ function ProjectsComponent() {
           "SQL Server",
         ],
         links: [
-          { type: "code", href: "https://github.com/akashweb05/AgriTech" },
-        ],
-      },
-      {
-        title: "GrandConnect – Social Platform for Seniors",
-        desc: "Developed a social platform with real-time video conferencing and chat features tailored for seniors, integrating Jitsi and .NET Core API. Designed an accessibility-focused UI for ease of use and senior-friendly interaction.",
-        tags: [
-          "React",
-          "Javascript",
-          "Bootstrap",
-          "Jitsi",
-          "C#",
-          ".NET Core Web API",
-          "SQL Server",
-        ],
-        links: [
-          {
-            type: "code",
-            href: "https://github.com/akashweb05/GrandConnect",
-          },
-          { type: "demo", href: "https://youtu.be/mDTY8aejRf4" },
-        ],
-      },
-      {
-        title: "FraudShield AI - Fraud Detection System",
-        desc: "AI-powered fraud detection system using vector embeddings, rule-based checks, and anomaly detection on TiDB Cloud. Provides real-time risk scoring and an interactive frontend for querying transactions.",
-        tags: [
-          "Python",
-          "FastAPI",
-          "sentence-transformers",
-          "TiDB Cloud",
-          "React",
-        ],
-        links: [
-          {
-            type: "code",
-            href: "https://github.com/akashweb05/FraudShield-AI",
-          },
-          { type: "demo", href: "https://youtu.be/hb5ITORiHQo" },
+          { type: "code", href: "https://github.com/prabhweb03/AgriTech" },
         ],
       },
       {
@@ -138,12 +100,12 @@ function ProjectsComponent() {
         links: [
           {
             type: "code",
-            href: "https://github.com/akashweb05/booksmanagement",
+            href: "https://github.com/prabhweb03/booksmanagement",
           },
         ],
       },
     ],
-    []
+    [],
   );
 
   return (

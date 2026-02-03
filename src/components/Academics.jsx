@@ -27,10 +27,10 @@ const itemVariants = {
   },
 };
 
-
 // --- Child Component (No changes needed) ---
 const EducationCard = memo(({ education }) => {
-  const { logo, alt, title, link, program, year, scoreLabel, score } = education;
+  const { logo, alt, title, link, program, year, scoreLabel, score } =
+    education;
 
   return (
     // This card is now an item in the list's stagger animation
@@ -51,7 +51,9 @@ const EducationCard = memo(({ education }) => {
         />
       </div>
       <div className="flex flex-col text-left gap-1">
-        <h3 className="text-lg sm:text-xl font-semibold text-foreground">{title}</h3>
+        <h3 className="text-lg sm:text-xl font-semibold text-foreground">
+          {title}
+        </h3>
         <a
           href={link}
           target="_blank"
@@ -65,7 +67,10 @@ const EducationCard = memo(({ education }) => {
             <span className="font-medium text-foreground/80">Year:</span> {year}
           </p>
           <p>
-            <span className="font-medium text-foreground/80">{scoreLabel}:</span> {score}
+            <span className="font-medium text-foreground/80">
+              {scoreLabel}:
+            </span>{" "}
+            {score}
           </p>
         </div>
       </div>
@@ -73,7 +78,6 @@ const EducationCard = memo(({ education }) => {
   );
 });
 EducationCard.displayName = "EducationCard";
-
 
 // --- Static Data (No changes needed) ---
 const ACADEMICS_DATA = [
@@ -87,27 +91,19 @@ const ACADEMICS_DATA = [
     scoreLabel: "CGPA",
     score: "8.14 / 10",
   },
-  {
-    logo: "/assets/logos/ssps logo.jpg",
-    alt: "Saint Soldier Public School Logo",
-    title: "Saint Soldier Public Senior Secondary School, Ferozepur",
-    link: "https://stsoldiersschool.in/",
-    program: "CBSE (Class XII - 2024, Class X - 2022)",
-    year: "2024",
-    scoreLabel: "Percentage",
-    score: "Class XII - 91.00%, Class X - 83.20%",
-  },
 ];
-
 
 // --- Main Academics Component ---
 const AcademicsComponent = memo(function Academics() {
   const educationCards = useMemo(
     () =>
       ACADEMICS_DATA.map((education, index) => (
-        <EducationCard key={`${education.title}-${index}`} education={education} />
+        <EducationCard
+          key={`${education.title}-${index}`}
+          education={education}
+        />
       )),
-    []
+    [],
   );
 
   return (
@@ -121,16 +117,23 @@ const AcademicsComponent = memo(function Academics() {
         className="flex flex-col items-center w-full"
       >
         {/* Item 1: The header text block */}
-        <motion.div variants={itemVariants} className="flex flex-col items-center text-center">
-            <h2 className="text-4xl sm:text-5xl font-bold text-center mb-4 flex items-center gap-4 text-foreground">
-                <GraduationCap className="w-8 h-8 sm:w-11 sm:h-11 text-primary drop-shadow-sm" />
-                Education
-            </h2>
-            <motion.p variants={itemVariants} className="text-lg text-muted-foreground max-w-2xl mx-auto mb-10">
-                My academic journey has been a blend of rigorous learning and practical
-                application, spanning general academics and engineering. Here are the
-                institutions and milestones that have shaped my foundation.
-            </motion.p>
+        <motion.div
+          variants={itemVariants}
+          className="flex flex-col items-center text-center"
+        >
+          <h2 className="text-4xl sm:text-5xl font-bold text-center mb-4 flex items-center gap-4 text-foreground">
+            <GraduationCap className="w-8 h-8 sm:w-11 sm:h-11 text-primary drop-shadow-sm" />
+            Education
+          </h2>
+          <motion.p
+            variants={itemVariants}
+            className="text-lg text-muted-foreground max-w-2xl mx-auto mb-10"
+          >
+            My academic journey has been a blend of rigorous learning and
+            practical application, spanning general academics and engineering.
+            Here are the institutions and milestones that have shaped my
+            foundation.
+          </motion.p>
         </motion.div>
 
         {/* Item 2: The entire list of education cards */}

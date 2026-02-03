@@ -1,4 +1,4 @@
-# Personal Portfolio Website - Akashdeep Singh
+# Personal Portfolio Website - Prabhjot Singh
 
 A clean, modern, and highly performant personal portfolio website built with **React**, **Vite**, **Tailwind CSS**, and **Framer Motion**. This template is designed to be easily customizable and showcases a professional, animation-rich user interface.
 
@@ -8,34 +8,34 @@ It features a multi-page architecture with dedicated sections for an introductio
 
 ## 🚀 Live Demo
 
-[**View Portfolio on Netlify**](https://akashdeepsingh05.netlify.app)
+[**View Portfolio on Netlify**](https://prabhjotweb03.netlify.app)
 
 ---
 
 ## ✨ Features
 
--   **Modern & Responsive UI:** Clean, minimalist design that looks great on all devices.
--   **Multi-Page Architecture:** Smooth client-side routing between all sections using React Router.
--   **Robust Animations:**
-    -   Seamless page transitions powered by Framer Motion.
-    -   Reliable "staggered entrance" animations for content on each page.
--   **Dark/Light Mode:** A beautiful, persistent theme toggle for user preference.
--   **Component-Based:** Built with reusable components for easy maintenance and customization.
--   **Contact Form Integration:** A functional contact form powered by Formspree.
--   **Performance-Optimized:** Fast load times and a smooth experience thanks to Vite and best practices.
+- **Modern & Responsive UI:** Clean, minimalist design that looks great on all devices.
+- **Multi-Page Architecture:** Smooth client-side routing between all sections using React Router.
+- **Robust Animations:**
+  - Seamless page transitions powered by Framer Motion.
+  - Reliable "staggered entrance" animations for content on each page.
+- **Dark/Light Mode:** A beautiful, persistent theme toggle for user preference.
+- **Component-Based:** Built with reusable components for easy maintenance and customization.
+- **Contact Form Integration:** A functional contact form powered by Formspree.
+- **Performance-Optimized:** Fast load times and a smooth experience thanks to Vite and best practices.
 
 ---
 
 ## 🛠️ Tech Stack
 
--   **Framework:** [React](https://react.dev/)
--   **Build Tool:** [Vite](https://vitejs.dev/)
--   **Styling:** [Tailwind CSS](https://tailwindcss.com/)
--   **UI Components:** [Shadcn/ui](https://ui.shadcn.com/)
--   **Animation:** [Framer Motion](https://www.framer.com/motion/)
--   **Icons:** [Lucide React](https://lucide.dev/)
--   **Routing:** [React Router](https://reactrouter.com/)
--   **Deployment:** [Netlify](https://netlify.com/)
+- **Framework:** [React](https://react.dev/)
+- **Build Tool:** [Vite](https://vitejs.dev/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **UI Components:** [Shadcn/ui](https://ui.shadcn.com/)
+- **Animation:** [Framer Motion](https://www.framer.com/motion/)
+- **Icons:** [Lucide React](https://lucide.dev/)
+- **Routing:** [React Router](https://reactrouter.com/)
+- **Deployment:** [Netlify](https://netlify.com/)
 
 ---
 
@@ -46,6 +46,7 @@ To get a local copy up and running, follow these simple steps.
 ### Prerequisites
 
 Make sure you have Node.js and npm installed on your machine.
+
 - `npm`
   ```sh
   npm install npm@latest -g
@@ -98,4 +99,4 @@ src/
 
 ## ✒️ Author
 
-**Akashdeep Singh**
+**Prabhjot Singh**

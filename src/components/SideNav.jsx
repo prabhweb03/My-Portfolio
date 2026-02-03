@@ -69,10 +69,15 @@ const NavItem = memo(({ link, onNavClick, isActive }) => {
         className={`flex flex-row items-center justify-start gap-4 text-lg font-medium transition-colors duration-200 py-2 w-full
           ${isActive ? "text-primary" : "text-foreground hover:text-primary"}
         `}
-        style={{ display: 'flex', flexDirection: 'row', alignItems: 'center' }}
+        style={{ display: "flex", flexDirection: "row", alignItems: "center" }}
       >
-        <Icon className="w-5 h-5 flex-shrink-0" style={{ display: 'inline-block' }} />
-        <span className="leading-none" style={{ display: 'inline-block' }}>{link.text}</span>
+        <Icon
+          className="w-5 h-5 flex-shrink-0"
+          style={{ display: "inline-block" }}
+        />
+        <span className="leading-none" style={{ display: "inline-block" }}>
+          {link.text}
+        </span>
       </Link>
     </motion.li>
   );
@@ -83,15 +88,24 @@ const SideNav = memo(({ open, onClose }) => {
   const location = useLocation();
 
   // Memoize event handlers
-  const handleKeyDown = useCallback((e) => {
-    if (e.key === "Escape") onClose();
-  }, [onClose]);
+  const handleKeyDown = useCallback(
+    (e) => {
+      if (e.key === "Escape") onClose();
+    },
+    [onClose],
+  );
 
-  const handleClickOutside = useCallback((e) => {
-    if (!e.target.closest(".side-nav-panel") && !e.target.closest(".hamburger")) {
-      onClose();
-    }
-  }, [onClose]);
+  const handleClickOutside = useCallback(
+    (e) => {
+      if (
+        !e.target.closest(".side-nav-panel") &&
+        !e.target.closest(".hamburger")
+      ) {
+        onClose();
+      }
+    },
+    [onClose],
+  );
 
   useEffect(() => {
     if (!open) return;
@@ -108,15 +122,17 @@ const SideNav = memo(({ open, onClose }) => {
   }, [open, handleKeyDown, handleClickOutside]);
 
   // Memoize nav items to prevent recreation
-  const navItems = useMemo(() =>
-    navLinks.map((link) => (
-      <NavItem
-        key={link.to}
-        link={link}
-        onNavClick={onClose}
-        isActive={location.pathname === link.to}
-      />
-    )), [onClose, location.pathname]
+  const navItems = useMemo(
+    () =>
+      navLinks.map((link) => (
+        <NavItem
+          key={link.to}
+          link={link}
+          onNavClick={onClose}
+          isActive={location.pathname === link.to}
+        />
+      )),
+    [onClose, location.pathname],
   );
 
   return (
@@ -131,7 +147,7 @@ const SideNav = memo(({ open, onClose }) => {
         onClick={onClose}
         style={{
           willChange: "opacity",
-          transform: "translate3d(0, 0, 0)"
+          transform: "translate3d(0, 0, 0)",
         }}
       />
 
@@ -144,7 +160,7 @@ const SideNav = memo(({ open, onClose }) => {
         aria-label="Main Navigation"
         style={{
           willChange: "transform, opacity",
-          transform: "translate3d(0, 0, 0)"
+          transform: "translate3d(0, 0, 0)",
         }}
       >
         {/* Close Button */}
@@ -159,9 +175,7 @@ const SideNav = memo(({ open, onClose }) => {
         </motion.button>
 
         {/* Navigation Links */}
-        <ul className="flex-1 space-y-6">
-          {navItems}
-        </ul>
+        <ul className="flex-1 space-y-6">{navItems}</ul>
       </motion.nav>
     </>
   );
