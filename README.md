@@ -8,7 +8,7 @@ It features a multi-page architecture with dedicated sections for an introductio
 
 ## 🚀 Live Demo
 
-[**View Portfolio on Netlify**](https://prabhjotweb03.netlify.app)
+[**View Portfolio on Netlify**](https://prabhweb03.netlify.app)
 
 ---
 
